@@ -35,7 +35,7 @@ This repository contains sample tutorials, examples, and reference applications 
 - Host documentation: https://axisvela.github.io/praxo-core/languages/java/
 - Host Gradle (Kotlin DSL): `implementation("com.axisvela:praxo-core:0.20.0")`
 - Host Gradle (Groovy DSL): `implementation 'com.axisvela:praxo-core:0.20.0'`
-- Host source release JAR before Maven Central publication: [`praxo-core-0.28.0.jar`](https://github.com/axisvela/praxo-core/releases/tag/java/v0.28.0) (`implementation(files("libs/praxo-core-0.28.0.jar"))`)
+- Host built source release JAR before Maven Central publication: [`praxo-core-0.27.0.jar`](https://github.com/axisvela/praxo-core/releases/tag/java/v0.27.0) (`implementation(files("libs/praxo-core-0.27.0.jar"))`)
 
 Sample instructions live in [`language/scala/README.md`](language/scala/README.md) and [`language/scala/examples/README.md`](language/scala/examples/README.md). Those commands use canonical monorepo paths; in this standalone sample mirror, use the host Core checkout or package and adapt the import/classpath as documented by the host Core.
 

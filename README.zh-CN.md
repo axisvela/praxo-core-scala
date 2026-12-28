@@ -30,7 +30,7 @@
 - 宿主文档：[中文](https://axisvela.github.io/praxo-core/zh-CN/languages/java/) / [English](https://axisvela.github.io/praxo-core/languages/java/)
 - Host Gradle (Kotlin DSL): `implementation("com.axisvela:praxo-core:0.20.0")`
 - Host Gradle (Groovy DSL): `implementation 'com.axisvela:praxo-core:0.20.0'`
-- Host source release JAR before Maven Central publication: [`praxo-core-0.28.0.jar`](https://github.com/axisvela/praxo-core/releases/tag/java/v0.28.0) (`implementation(files("libs/praxo-core-0.28.0.jar"))`)
+- Host built source release JAR before Maven Central publication: [`praxo-core-0.27.0.jar`](https://github.com/axisvela/praxo-core/releases/tag/java/v0.27.0) (`implementation(files("libs/praxo-core-0.27.0.jar"))`)
 
 示例说明见 [`language/scala/README.md`](language/scala/README.md) 与 [`language/scala/examples/README.md`](language/scala/examples/README.md)。示例命令使用 monorepo 路径；在独立示例镜像中请按宿主 Core 的文档调整导入或 classpath。
 
