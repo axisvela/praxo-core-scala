@@ -16,7 +16,7 @@
 | 宿主文档 | [中文](https://axisvela.github.io/praxo-core/zh-CN/languages/java/) / [English](https://axisvela.github.io/praxo-core/languages/java/) |
 | 示例源码标签 | [`scala/v0.11.0`](https://github.com/axisvela/praxo-core/tree/scala/v0.11.0) |
 | 当前示例版本 | `0.11.0` |
-| 契约 | `SPEC_VERSION` `0.4.0` |
+| 契约 | `SPEC_VERSION` `0.5.0` |
 | 注册表发布 | 未发布（仅示例） |
 | 许可证 | MIT |
 
