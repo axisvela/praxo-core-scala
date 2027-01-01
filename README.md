@@ -1,6 +1,6 @@
 # PRAXO-CORE for Scala
 
-PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. Scala consumes the Java Core classes. This is a sample, not an independent contract implementation. Sample source version `0.11.0` is bound to `SPEC_VERSION` `0.4.0` and `java/v0.28.0`; no separate package is published.
+PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. Scala consumes the Java Core classes. This is a sample, not an independent contract implementation. Sample source version `0.11.0` is bound to `SPEC_VERSION` `0.5.0` and `java/v0.29.0`; no separate package is published.
 
 ## At a glance
 
@@ -10,7 +10,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Host Framework Implementation | [Java Core](https://github.com/axisvela/praxo-core-java) |
 | Host package | `com.axisvela:praxo-core` |
 | Host install/use | `Maven: com.axisvela:praxo-core` |
-| Host Gradle | `implementation("com.axisvela:praxo-core:0.20.0")` |
+| Host Gradle | `implementation("com.axisvela:praxo-core:0.29.0")` |
 | Host documentation | https://axisvela.github.io/praxo-core/languages/java/ |
 | Sample source tag | [`scala/v0.11.0`](https://github.com/axisvela/praxo-core/tree/scala/v0.11.0) |
 | Current sample version | `0.11.0` |
@@ -33,9 +33,8 @@ This repository contains sample tutorials, examples, and reference applications 
 - Host install/use: `Maven: com.axisvela:praxo-core`
 - Host repository: https://github.com/axisvela/praxo-core-java
 - Host documentation: https://axisvela.github.io/praxo-core/languages/java/
-- Host Gradle (Kotlin DSL): `implementation("com.axisvela:praxo-core:0.20.0")`
-- Host Gradle (Groovy DSL): `implementation 'com.axisvela:praxo-core:0.20.0'`
-- Host built source release JAR before Maven Central publication: [`praxo-core-0.28.0.jar`](https://github.com/axisvela/praxo-core/releases/tag/java/v0.28.0) (`implementation(files("libs/praxo-core-0.28.0.jar"))`)
+- Host Gradle (Kotlin DSL): `implementation("com.axisvela:praxo-core:0.29.0")`
+- Host Gradle (Groovy DSL): `implementation 'com.axisvela:praxo-core:0.29.0'`
 
 Sample instructions live in [`language/scala/README.md`](language/scala/README.md) and [`language/scala/examples/README.md`](language/scala/examples/README.md). Those commands use canonical monorepo paths; in this standalone sample mirror, use the host Core checkout or package and adapt the import/classpath as documented by the host Core.
 

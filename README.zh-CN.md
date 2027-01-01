@@ -12,7 +12,7 @@
 | 宿主框架实现 | [Java Core](https://github.com/axisvela/praxo-core-java) |
 | 宿主包 | `com.axisvela:praxo-core` |
 | 宿主安装/使用 | `Maven: com.axisvela:praxo-core` |
-| 宿主 Gradle | `implementation("com.axisvela:praxo-core:0.20.0")` |
+| 宿主 Gradle | `implementation("com.axisvela:praxo-core:0.29.0")` |
 | 宿主文档 | [中文](https://axisvela.github.io/praxo-core/zh-CN/languages/java/) / [English](https://axisvela.github.io/praxo-core/languages/java/) |
 | 示例源码标签 | [`scala/v0.11.0`](https://github.com/axisvela/praxo-core/tree/scala/v0.11.0) |
 | 当前示例版本 | `0.11.0` |
@@ -28,9 +28,8 @@
 - 宿主安装/使用：`Maven: com.axisvela:praxo-core`
 - 宿主仓库：https://github.com/axisvela/praxo-core-java
 - 宿主文档：[中文](https://axisvela.github.io/praxo-core/zh-CN/languages/java/) / [English](https://axisvela.github.io/praxo-core/languages/java/)
-- Host Gradle (Kotlin DSL): `implementation("com.axisvela:praxo-core:0.20.0")`
-- Host Gradle (Groovy DSL): `implementation 'com.axisvela:praxo-core:0.20.0'`
-- Host built source release JAR before Maven Central publication: [`praxo-core-0.28.0.jar`](https://github.com/axisvela/praxo-core/releases/tag/java/v0.28.0) (`implementation(files("libs/praxo-core-0.28.0.jar"))`)
+- Host Gradle (Kotlin DSL): `implementation("com.axisvela:praxo-core:0.29.0")`
+- Host Gradle (Groovy DSL): `implementation 'com.axisvela:praxo-core:0.29.0'`
 
 示例说明见 [`language/scala/README.md`](language/scala/README.md) 与 [`language/scala/examples/README.md`](language/scala/examples/README.md)。示例命令使用 monorepo 路径；在独立示例镜像中请按宿主 Core 的文档调整导入或 classpath。
 
